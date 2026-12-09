@@ -1,0 +1,76 @@
+.lead {
+  max-width: 760px;
+  margin: 8px 0 24px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--faction, var(--accent));
+  border-radius: 10px;
+  padding: 16px 18px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.card:hover {
+  border-color: var(--faction, var(--accent));
+}
+
+.card[data-faction="spm"] { --faction: var(--spm); }
+.card[data-faction="ork"] { --faction: var(--ork); }
+.card[data-faction="nec"] { --faction: var(--nec); }
+.card[data-faction="adm"] { --faction: var(--adm); }
+
+.card dl {
+  margin: 12px 0;
+  display: grid;
+  gap: 4px;
+}
+
+.card dl div {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.card dt {
+  color: var(--muted);
+}
+
+.card dd {
+  margin: 0;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.bar {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--hover);
+  overflow: hidden;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: var(--faction, var(--accent));
+}
+
+.barLabel {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.foot {
+  margin-top: 24px;
+  color: var(--muted);
+}

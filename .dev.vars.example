@@ -1,0 +1,2 @@
+# Local development only. Turns the Access check off for `pnpm dev`. Never set this on the real Worker.
+ALLOW_NO_AUTH="1"

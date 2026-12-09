@@ -1,0 +1,21 @@
+{
+  "name": "dow4-explorer",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "scripts": {
+    "dev": "node scripts/ensure-dist.mjs && concurrently -k -n api,web -c blue,green \"wrangler dev --port 8787\" \"pnpm --filter @dow4/web dev\"",
+    "build": "pnpm --filter @dow4/web build",
+    "deploy": "pnpm build && wrangler deploy",
+    "data:import": "node scripts/import-data.mjs",
+    "migrate:local": "wrangler d1 migrations apply dow4-explorer --local",
+    "migrate:remote": "wrangler d1 migrations apply dow4-explorer --remote",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm --filter @dow4/core test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.5",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.172.1"
+  }
+}

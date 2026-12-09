@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+*.log
+# game data stays out of git: it comes from your own install and is replaced every patch
+data/*
+!data/README.md
+packages/web/public/data/*
+!packages/web/public/data/README.md

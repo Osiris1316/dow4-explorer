@@ -1,0 +1,47 @@
+.wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.input {
+  width: 260px;
+  max-width: 100%;
+}
+
+.compact .input {
+  width: 100%;
+  min-width: 140px;
+  padding: 3px 7px;
+  font-size: 14px;
+}
+
+.compact {
+  width: 100%;
+}
+
+.state {
+  font-size: 12px;
+  color: var(--ok);
+  min-width: 52px;
+  white-space: nowrap;
+}
+
+.err {
+  color: var(--warn-ink);
+  background: var(--warn-bg);
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.notes {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.notes textarea {
+  width: 100%;
+  resize: vertical;
+}

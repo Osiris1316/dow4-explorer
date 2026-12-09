@@ -1,0 +1,146 @@
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.head p {
+  max-width: 720px;
+  margin: 6px 0 0;
+}
+
+.export {
+  border: 1px solid var(--line);
+  background: var(--card);
+  border-radius: 6px;
+  padding: 7px 12px;
+  text-decoration: none;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.export:hover {
+  background: var(--hover);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 20px 0 10px;
+}
+
+.kinds {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.kinds button {
+  border-color: transparent;
+  background: transparent;
+  color: var(--muted);
+}
+
+.kinds button.on {
+  background: var(--card);
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.n {
+  margin-left: 6px;
+  font-size: 12px;
+  color: var(--faint);
+}
+
+.progress {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  font-size: 13px;
+}
+
+.bar {
+  width: 220px;
+  height: 6px;
+  background: var(--hover);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+}
+
+.table {
+  display: grid;
+  border-top: 1px solid var(--line);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 16px minmax(220px, 1.2fr) minmax(160px, 1fr) minmax(220px, 1.3fr) minmax(120px, 1fr);
+  gap: 12px;
+  align-items: center;
+  padding: 6px 4px;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
+
+.row:hover {
+  background: var(--hover);
+}
+
+.th {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.th:hover {
+  background: none;
+}
+
+.idcell {
+  min-width: 0;
+}
+
+.idcell a {
+  border: 0;
+}
+
+.label {
+  color: var(--muted);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.note {
+  color: var(--faint);
+  font-size: 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 800px) {
+  .row {
+    grid-template-columns: 14px 1fr;
+    gap: 4px 10px;
+  }
+  .row > :nth-child(n + 3) {
+    grid-column: 2;
+  }
+  .th {
+    display: none;
+  }
+}
