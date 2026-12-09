@@ -14,7 +14,7 @@
     {
       "binding": "DB",
       "database_name": "dow4-explorer",
-      "database_id": "REPLACE_WITH_YOUR_DATABASE_ID",
+      "database_id": "cb21e974-a14b-4c53-85d4-bbcf28361264",
       "migrations_dir": "packages/core/src/db/migrations"
     }
   ],
